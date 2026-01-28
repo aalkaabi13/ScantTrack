@@ -1,0 +1,7 @@
+{
+  "name": "ScanTrack Pro",
+  "description": "A mobile-only item-level inventory and asset tracking app featuring barcode scanning, facility management, and repair workflows.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
